@@ -1,6 +1,9 @@
-# Student Study Planner 
+# Student Study Planner
 Welcome to the SETAP23-24_Coursework wiki!
-this is abouth...
+
+Our Student Study Planner aims to automatically coordinate study sessions for diverse academic subjects, seamlessly integrating with a student's non-academic commitments.
+
+This will be a calendar-like application that will help a student organise all events automatically as student will be able to export timetables and calendars.
 
 
 ## Contributors 
@@ -11,9 +14,7 @@ this is abouth...
 * [UP2104647 — up2104647](https://github.com/up210464)
 * [UP2111821 — nabmat](https://github.com/nabmat) 
 
-## [Installation](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/Installation)
+## [How to Installation](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/Installation)
 
-## Features
-### login
-### add task
+## [Features in Our Planner](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/Features)
 
