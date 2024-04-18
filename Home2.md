@@ -11,7 +11,7 @@ This will be a calendar-like application that will help a student organise all e
 * [UP2113294 — bennnnnnwest](https://github.com/bennnnnnwest)
 * [UP2154598 — fl720](https://github.com/fl720)
 * [UP2106696 — GeorgeLazos](https://github.com/GeorgeLazos)
-* [UP2104647 — up2104647](https://github.com/up210464)
+* [UP2104647 — up2104647](https://github.com/up2104647)
 * [UP2111821 — nabmat](https://github.com/nabmat) 
 
 ## [How to Installation](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/Installation)
