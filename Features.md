@@ -35,11 +35,26 @@
 
 
 ### 06. Automatically Schedule the User's Task to the User's Preferences 
+> Student Study Planner will priorities the highest tasks to be scheduled first and lowest tasks last. 
+
+> The user will be informed before the system moves any tasks. 
+
+> Third-party calendar has the priority. If a task is overlapped with an event from third-party calendar, the system will move the task around. 
+
 
 ### 07. Notified of Upcoming Tasks and Deadlines 
+> The notification will be displayed 15 minutes before and at the beginning of the scheduled time of the task. 
+
 
 ### 08. Ability to Turn off the Automatic Scheduler 
+> The user can turn off the automatically scheduler in the system if needed. 
 
-### 09. Home Page will Always Show the Schedule 
+
+### 09. Home Page will Always Show the Schedule
+>  The user will be always see the home page with scheduled tasks on its screen with task's title, start and end time for every task.
+
 
 ### 10. User Has Full Access to Their Own Account 
+> The user will be able to change their account's linked email address and their password whenever they want. 
+
+### 11. All Information is Guaranteed to be Secured 
