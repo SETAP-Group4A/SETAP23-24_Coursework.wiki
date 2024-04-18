@@ -16,5 +16,5 @@ This will be a calendar-like application that will help a student organise all e
 
 ## [How to Installation](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/Installation)
 
-## [Features in Our Planner](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/Features)
+## [Features in Our Student Study Planner](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/Features)
 
