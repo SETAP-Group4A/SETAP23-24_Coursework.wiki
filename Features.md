@@ -15,14 +15,14 @@
 
 
 ### [05. dependencies Module](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/05.-dependencies-Module) 
-> 
+> The Student Study Planner will monitor user's login status for every refresh. 
 
 
 ### [06. navbar Module](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/06.-navbar-Module) 
-> 
+> The Student Study Planner provides a sign out option to the user. User can also access profile page, setting page and dashboard page. In the dashboard, there will be a title that named user's Study Planner every time when the dashboard page has been loaded. 
 
 ### [07. profile Module](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/07.-profile-Module)
->
+> Users can always check their personal information in the Student Study Planner and allows the users to put a new user name or a new email address.  
 
 ---
 [RETURN TO STUDENT STUDY PLANNER WIKI HOME PAGE](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/Home2)
