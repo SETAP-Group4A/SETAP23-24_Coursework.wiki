@@ -1,9 +1,7 @@
 ## Our Student Study Planner has the following features:
 
-### 01. Create an Account 
-> The user will be able to register themselves. 
-
-> The user's password and any personal information will be encrypted. 
+### 01. [login_signup Module](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/01.-login_signup-Module)
+> The user will be able to register themselves or login with a valid email address and a valid password and any personal information will be encrypted. 
 
 
 ### 02. Add Event to the Planner
