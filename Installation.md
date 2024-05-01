@@ -30,4 +30,4 @@ http://localhost:3000
 ```
 
 ---
-[RETURN TO STUDENT STUDY PLANNER WIKI HOME PAGE](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/Home2)
+[RETURN TO STUDENT STUDY PLANNER WIKI HOME PAGE](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/Home)
