@@ -6,9 +6,6 @@
 ### [02. addtask Module](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/02.-addtask-Module)
 > The user can create a task or scheduled event from the main screen. Each task will be required to title and priorities with three levels: HIGH, MEDIUM and LOW. The user should be able to set a date of the task, starting time and ending time of this task. It also allows the user to put a description of the task. 
 
-### [03. autoschedule Module](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/03.-autoschedule-Module)
-> The user can import their existing events on a third-party calendar and the Planner system will update the user's schedule on planner once an event has been added, modified or deleted from the third-party calendar. 
-
 
 ### [04. calendar Module](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/04.-calendar-Module)  
 > The Student Study Planner enables users to select different viewing mode of the calendar, allowing the users to view the tasks on the calendar in 3 days, a week or a month. It will display the task with different color under different priorities. 
