@@ -19,7 +19,10 @@
 > The Student Study Planner provides a sign out option to the user. User can also access profile page, setting page and dashboard page. In the dashboard, there will be a title that named user's Study Planner every time when the dashboard page has been loaded. 
 
 ### [06. profile Module](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/07.-profile-Module)
-> Users can always check their personal information in the Student Study Planner and allows the users to put a new user name or a new email address.  
+> Users can always check their personal information in the Student Study Planner and allows the users to put a new user name or a new email address. 
+
+### [07. calendar API](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/07.-Calendar-API)
+> User is able to import their calendar from google which allow them to get their events that they have got saved on it to upload straight onto the calendar that we have made.
 
 ---
 [RETURN TO STUDENT STUDY PLANNER WIKI HOME PAGE](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/Home)
