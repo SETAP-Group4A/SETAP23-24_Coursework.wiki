@@ -7,18 +7,18 @@
 > The user can create a task or scheduled event from the main screen. Each task will be required to title and priorities with three levels: HIGH, MEDIUM and LOW. The user should be able to set a date of the task, starting time and ending time of this task. It also allows the user to put a description of the task. 
 
 
-### [04. calendar Module](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/04.-calendar-Module)  
+### [03. calendar Module](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/04.-calendar-Module)  
 > The Student Study Planner enables users to select different viewing mode of the calendar, allowing the users to view the tasks on the calendar in 3 days, a week or a month. It will display the task with different color under different priorities. 
 
 
-### [05. dependencies Module](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/05.-dependencies-Module) 
+### [04. dependencies Module](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/05.-dependencies-Module) 
 > The Student Study Planner will monitor user's login status for every refresh. 
 
 
-### [06. navbar Module](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/06.-navbar-Module) 
+### [05. navbar Module](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/06.-navbar-Module) 
 > The Student Study Planner provides a sign out option to the user. User can also access profile page, setting page and dashboard page. In the dashboard, there will be a title that named user's Study Planner every time when the dashboard page has been loaded. 
 
-### [07. profile Module](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/07.-profile-Module)
+### [06. profile Module](https://github.com/SETAP-Group4A/SETAP23-24_Coursework/wiki/07.-profile-Module)
 > Users can always check their personal information in the Student Study Planner and allows the users to put a new user name or a new email address.  
 
 ---
